@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new:*)",
+      "Bash(dotnet run)",
+      "Bash(dotnet run:*)",
+      "Bash(test:*)",
+      "Bash(powershell -Command \"$msg = ''This is a very long message that exceeds one hundred characters in total length when counted carefully''; $msg.Length\")",
+      "Bash(verbosity=detailed)",
+      "Bash(powershell -Command:*)",
+      "Bash(test_results.txt)",
+      "Bash(Select-String \"Passed|Failed|Total\")",
+      "Bash(cat:*)",
+      "Bash(git checkout:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

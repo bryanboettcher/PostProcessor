@@ -1,0 +1,93 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  PostProcessor.Core -> C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Core\bin\Debug\net8.0\PostProcessor.Core.dll
+  PostProcessor.Tests -> C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Tests\bin\Debug\net8.0\PostProcessor.Tests.dll
+Test run for C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Tests\bin\Debug\net8.0\PostProcessor.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.14.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+  Failed It_should_have_comment_parameter [30 ms]
+  Error Message:
+   Expected Subject.Parameters to contain 1 item(s), but found 2: {"", "; retract now"}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Collections.GenericCollectionAssertions`3.HaveCount(Int32 expected, String because, Object[] becauseArgs)
+   at PostProcessor.Tests.Commands.Extrusion.FirmwareRetractCommand_Tests.When_parsing_G10_with_inline_comment.It_should_have_comment_parameter() in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Tests\Commands\Extrusion\FirmwareRetractCommand_Tests.cs:line 147
+
+
+  Failed It_should_have_comment_parameter [< 1 ms]
+  Error Message:
+   Expected Subject.Parameters to contain 1 item(s), but found 2: {"", "; unretract now"}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Collections.GenericCollectionAssertions`3.HaveCount(Int32 expected, String because, Object[] becauseArgs)
+   at PostProcessor.Tests.Commands.Extrusion.FirmwareUnretractCommand_Tests.When_parsing_G11_with_inline_comment.It_should_have_comment_parameter() in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Tests\Commands\Extrusion\FirmwareUnretractCommand_Tests.cs:line 147
+
+
+  Failed It_should_have_comment_in_parameters [14 ms]
+  Error Message:
+   Expected cmd!.Parameters to contain 1 item(s), but found 2: {"", "; retract filament"}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Collections.GenericCollectionAssertions`3.HaveCount(Int32 expected, String because, Object[] becauseArgs)
+   at PostProcessor.Tests.Streaming.ExtrusionStreamer_Tests.When_processing_G10_with_comment.It_should_have_comment_in_parameters() in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Tests\Streaming\ExtrusionStreamer_Tests.cs:line 100
+
+
+  Failed It_should_be_firmware_retract_command [1 ms]
+  Error Message:
+   System.FormatException : The input string '' was not in a correct format.
+  Stack Trace:
+     at System.Number.ThrowFormatException[TChar](ReadOnlySpan`1 value)
+   at System.UInt16.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+   at PostProcessor.Core.GCodes.Core.BaseGCodeCommand.ParseCommandNumber(String input) in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Core\GCodes\Core\BaseGCodeCommand.cs:line 45
+   at PostProcessor.Core.GCodes.Core.BaseGCodeCommand..ctor(String originalStatement) in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Core\GCodes\Core\BaseGCodeCommand.cs:line 36
+   at PostProcessor.Core.GCodes.StandardCommandGCode..ctor(String originalStatement) in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Core\GCodes\StandardCommandGCode.cs:line 10
+   at PostProcessor.Tests.Streaming.ExtrusionStreamer_Tests.When_processing_G10_with_extra_whitespace.Setup() in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Tests\Streaming\ExtrusionStreamer_Tests.cs:line 533
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+  Failed It_should_output_one_command [< 1 ms]
+  Error Message:
+   System.FormatException : The input string '' was not in a correct format.
+  Stack Trace:
+     at System.Number.ThrowFormatException[TChar](ReadOnlySpan`1 value)
+   at System.UInt16.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+   at PostProcessor.Core.GCodes.Core.BaseGCodeCommand.ParseCommandNumber(String input) in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Core\GCodes\Core\BaseGCodeCommand.cs:line 45
+   at PostProcessor.Core.GCodes.Core.BaseGCodeCommand..ctor(String originalStatement) in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Core\GCodes\Core\BaseGCodeCommand.cs:line 36
+   at PostProcessor.Core.GCodes.StandardCommandGCode..ctor(String originalStatement) in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Core\GCodes\StandardCommandGCode.cs:line 10
+   at PostProcessor.Tests.Streaming.ExtrusionStreamer_Tests.When_processing_G10_with_extra_whitespace.Setup() in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Tests\Streaming\ExtrusionStreamer_Tests.cs:line 533
+   at InvokeStub_When_processing_G10_with_extra_whitespace.Setup(Object, Object, IntPtr*)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+  Failed It_should_have_comment_in_parameters [< 1 ms]
+  Error Message:
+   Expected cmd!.Parameters to contain 1 item(s), but found 2: {"", "; unretract filament"}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Collections.GenericCollectionAssertions`3.HaveCount(Int32 expected, String because, Object[] becauseArgs)
+   at PostProcessor.Tests.Streaming.ExtrusionStreamer_Tests.When_processing_G11_with_comment.It_should_have_comment_in_parameters() in C:\Users\bryan\source\bryanboettcher\PostProcessor\PostProcessor.Tests\Streaming\ExtrusionStreamer_Tests.cs:line 218
+
+
+
+Failed!  - Failed:     6, Passed:   144, Skipped:     0, Total:   150, Duration: 93 ms - PostProcessor.Tests.dll (net8.0)
